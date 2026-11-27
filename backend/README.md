@@ -6,6 +6,8 @@
 
 - `GET /api/site`
 - `GET /api/publications`
+- `GET /api/projects`
+- `GET /api/patents`
 - `GET /health`
 
 ## 本地启动
@@ -21,4 +23,6 @@ node backend/server.js
 - 前端只负责渲染页面。
 - `data/site.json` 管理主页基础信息、栏目结构和项目入口。
 - `data/publications.json` 管理论文列表。
+- `data/projects.json` 管理中英文项目。
+- `data/patents.json` 管理中英文专利与著述。
 - 如果后期你要接数据库，只需要把这些接口替换成真实服务即可，前端代码基本不用动。

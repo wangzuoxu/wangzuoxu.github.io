@@ -1,0 +1,48 @@
+{
+  "zh": {
+    "id": "patents",
+    "index": "06",
+    "title": "专利和著述",
+    "panels": [
+      {
+        "title": "已公开专利",
+        "items": [
+          "一种基于多模态输入与智能优化的 3D 设计辅助方法，王佐旭，梁欣欣，2025，已公开。",
+          "一种使用多模态模型进行齿轮图像精准识别的方法及系统，王佐旭，梁欣欣，2024，已公开。",
+          "一种多模态知识图谱自动化生成方法及系统，王佐旭，鄢智杰，2024，已公开。",
+          "一种融合 Doc2vec 和 GAT 的专利跨领域推荐方法及系统，王佐旭，李明睿，2023，已公开。"
+        ]
+      },
+      {
+        "title": "著述",
+        "items": [
+          "/",
+          "/"
+        ]
+      }
+    ]
+  },
+  "en": {
+    "id": "patents",
+    "index": "06",
+    "title": "Patents and Writing",
+    "panels": [
+      {
+        "title": "Published Patents",
+        "items": [
+          "A 3D design assistance method based on multimodal inputs and intelligent optimization, Zuoxu Wang, Xinxin Liang, 2025, published.",
+          "A method and system for precise gear image recognition using multimodal models, Zuoxu Wang, Xinxin Liang, 2024, published.",
+          "A method and system for automated multimodal knowledge graph generation, Zuoxu Wang, Zhijie Shao, 2024, published.",
+          "A cross-domain patent recommendation method and system integrating Doc2Vec and GAT, Zuoxu Wang, Mingrui Li, 2023, published."
+        ]
+      },
+      {
+        "title": "Writing",
+        "items": [
+          "/",
+          "/"
+        ]
+      }
+    ]
+  }
+}

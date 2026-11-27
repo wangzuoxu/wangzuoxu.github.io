@@ -160,61 +160,6 @@
           "index": "04",
           "title": "代表论文"
         },
-        "projects": {
-          "id": "projects",
-          "index": "05",
-          "title": "研究项目",
-          "items": [
-            {
-              "meta": "2023 - 2025",
-              "title": "基于图网络的多模态设计知识融合与感知推荐方法",
-              "tag": "国家自然科学基金青年项目 · 主持",
-              "text": "面向多模态设计知识融合与推荐，研究设计知识的表示、对齐、关联和上下文感知推荐。",
-              "open": true
-            },
-            {
-              "meta": "2023 - 2025",
-              "title": "基于认知智能的复杂产品设计方法",
-              "tag": "国家级青年人才项目 · 主持",
-              "text": "研究认知智能赋能复杂产品设计的方法、系统与应用，面向需求理解、概念生成和方案优化。"
-            },
-            {
-              "meta": "2025 - 2027",
-              "title": "支撑产品设计 / 制造 / 服务一体化的数智化底座构建方法与技术",
-              "tag": "国家重点研发项目子任务 · 主持",
-              "text": "面向设计、制造与服务一体化场景，研究数字智能基础设施与工程知识协同机制。"
-            },
-            {
-              "meta": "2025",
-              "title": "模型视图识别软件",
-              "tag": "企业项目 · 主持",
-              "text": "面向工程设计场景的模型与视图自动识别工具，支持快速检索、理解和可视化。"
-            }
-          ]
-        },
-        "patents": {
-          "id": "patents",
-          "index": "06",
-          "title": "专利和著述",
-          "panels": [
-            {
-              "title": "已公开专利",
-              "items": [
-                "一种基于多模态输入与智能优化的 3D 设计辅助方法，王佐旭，梁欣欣，2025，已公开。",
-                "一种使用多模态模型进行齿轮图像精准识别的方法及系统，王佐旭，梁欣欣，2024，已公开。",
-                "一种多模态知识图谱自动化生成方法及系统，王佐旭，鄢智杰，2024，已公开。",
-                "一种融合 Doc2vec 和 GAT 的专利跨领域推荐方法及系统，王佐旭，李明睿，2023，已公开。"
-              ]
-            },
-            {
-              "title": "著述",
-              "items": [
-                "/",
-                "/"
-              ]
-            }
-          ]
-        },
         "teaching": {
           "id": "teaching",
           "index": "07",
@@ -450,61 +395,6 @@
           "id": "publications",
           "index": "04",
           "title": "Selected Publications"
-        },
-        "projects": {
-          "id": "projects",
-          "index": "05",
-          "title": "Research Projects",
-          "items": [
-            {
-              "meta": "2023 - 2025",
-              "title": "Graph-based multimodal design knowledge fusion and perception-aware recommendation",
-              "tag": "NSFC Youth Program · PI",
-              "text": "This project studies design knowledge representation, alignment, association, and context-aware recommendation for multimodal design knowledge fusion.",
-              "open": true
-            },
-            {
-              "meta": "2023 - 2025",
-              "title": "Complex product design methods based on cognitive intelligence",
-              "tag": "National-level youth talent program · PI",
-              "text": "We develop methods, systems, and applications of cognitive intelligence for complex product design, targeting requirement understanding, concept generation, and scheme optimization."
-            },
-            {
-              "meta": "2025 - 2027",
-              "title": "Methods and technologies for a digital-intelligent foundation supporting integrated product design, manufacturing, and service",
-              "tag": "Subtask of a national key R&D program · PI",
-              "text": "For integrated design, manufacturing, and service scenarios, the project studies digital-intelligent infrastructure and collaborative engineering knowledge mechanisms."
-            },
-            {
-              "meta": "2025",
-              "title": "Model-view recognition software",
-              "tag": "Industry project · PI",
-              "text": "An automatic model and view recognition tool for engineering design scenarios, enabling fast retrieval, understanding, and visualization."
-            }
-          ]
-        },
-        "patents": {
-          "id": "patents",
-          "index": "06",
-          "title": "Patents and Writing",
-          "panels": [
-            {
-              "title": "Published Patents",
-              "items": [
-                "A 3D design assistance method based on multimodal inputs and intelligent optimization, Zuoxu Wang, Xinxin Liang, 2025, published.",
-                "A method and system for precise gear image recognition using multimodal models, Zuoxu Wang, Xinxin Liang, 2024, published.",
-                "A method and system for automated multimodal knowledge graph generation, Zuoxu Wang, Zhijie Shao, 2024, published.",
-                "A cross-domain patent recommendation method and system integrating Doc2Vec and GAT, Zuoxu Wang, Mingrui Li, 2023, published."
-              ]
-            },
-            {
-              "title": "Writing",
-              "items": [
-                "/",
-                "/"
-              ]
-            }
-          ]
         },
         "teaching": {
           "id": "teaching",

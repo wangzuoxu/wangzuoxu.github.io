@@ -163,8 +163,9 @@
     </div>
   </section>
 
-  <section class="section" id="projects">
-    {{ sectionHeading(locale.sections.projects.index, locale.sections.projects.title) }}
+  {% set projectSection = projects[lang] %}
+  <section class="section" id="{{ projectSection.id }}">
+    {{ sectionHeading(projectSection.index, projectSection.title) }}
     <div class="section-body">
       <p class="projects-callout">
         {{ locale.ui.projectsGroupLabel }}:
@@ -172,7 +173,7 @@
         <span class="projects-callout-note">{{ locale.ui.projectsCallout }}</span>
       </p>
       <div class="project-list">
-        {% for item in locale.sections.projects.items %}
+        {% for item in projectSection.items %}
           <article class="project-item">
             <div class="item-meta">{{ item.meta }}</div>
             <div class="summary-title">{{ item.title }}</div>
@@ -183,11 +184,12 @@
     </div>
   </section>
 
-  <section class="section" id="patents">
-    {{ sectionHeading(locale.sections.patents.index, locale.sections.patents.title) }}
+  {% set patentSection = patents[lang] %}
+  <section class="section" id="{{ patentSection.id }}">
+    {{ sectionHeading(patentSection.index, patentSection.title) }}
     <div class="section-body">
       <div class="two-col">
-        {% for panel in locale.sections.patents.panels %}
+        {% for panel in patentSection.panels %}
           <div class="panel">
             <h3>{{ panel.title }}</h3>
             <ul class="bullet-list">

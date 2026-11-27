@@ -4,15 +4,15 @@ function apiPath(pathname) {
   return `${API_BASE}${pathname}`;
 }
 
-const DATA_URLS = [apiPath("/api/site"), "./data/site.json"];
-
 function selectLocale(site) {
   if (!site || !site.locales) return site;
   const htmlLang = (document.documentElement.lang || "").toLowerCase();
-  const lang = htmlLang.startsWith("en") ? "en" : "zh";
-  const locale = site.locales[lang] || site.locales[site.defaultLang] || site.locales.zh || site.locales.en;
+  const requestedLang = htmlLang.startsWith("en") ? "en" : "zh";
+  const lang = [requestedLang, site.defaultLang, "zh", "en"].find((key) => site.locales[key]);
+  const locale = site.locales[lang];
   return {
     ...locale,
+    lang,
     brand: site.brand,
     publicationsUrl: site.publicationsUrl,
     defaultLang: site.defaultLang,
@@ -227,42 +227,32 @@ async function loadJson(url) {
   return res.json();
 }
 
-async function loadData() {
-  for (const url of DATA_URLS) {
+async function loadData(name, alternateUrl) {
+  const urls = [apiPath(`/api/${name}`), alternateUrl, `./data/${name}.json`];
+  for (const url of new Set(urls.filter(Boolean))) {
     try {
       return await loadJson(url);
     } catch (_) {
       /* try next */
     }
   }
-  throw new Error("Unable to load site data");
-}
-
-async function loadPublications(urls) {
-  for (const url of urls) {
-    try {
-      return await loadJson(url);
-    } catch (_) {
-      /* try next */
-    }
-  }
-  throw new Error("Unable to load publications");
+  throw new Error(`Unable to load ${name} data`);
 }
 
 async function init() {
   const app = document.getElementById("app");
   if (!app) return;
   app.textContent = "Loading...";
-  const site = await loadData();
+  const site = await loadData("site");
   const data = selectLocale(site);
   document.title = data.pageTitle;
   document.documentElement.lang = data.pageLang;
   document.querySelector('meta[name="description"]').content = data.pageDescription;
-  const publications = await loadPublications([
-    apiPath("/api/publications"),
-    data.publicationsUrl,
-    "./data/publications.json",
-  ].filter(Boolean));
+  const [publications, projects, patents] = await Promise.all([
+    loadData("publications", data.publicationsUrl),
+    loadData("projects"),
+    loadData("patents"),
+  ]);
 
   app.replaceChildren(
     renderHero({ ...data.hero, brand: data.brand, ui: data.ui }, site.researchGroupUrl),
@@ -270,8 +260,8 @@ async function init() {
     renderSimpleSection(data.sections.work),
     renderTwoColSection(data.sections.research),
     renderPublications(data.sections.publications, publications, data.ui),
-    renderProjects(data.sections.projects, data.ui),
-    renderTwoColSection(data.sections.patents),
+    renderProjects(projects[data.lang], data.ui),
+    renderTwoColSection(patents[data.lang]),
     renderTwoColSection(data.sections.teaching),
     renderTwoColSection(data.sections.awards),
     renderContact(data.sections.contact, site.researchGroupUrl)

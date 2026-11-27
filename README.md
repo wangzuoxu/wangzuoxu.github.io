@@ -4,17 +4,12 @@
 
 ## 维护说明
 
-当前网站主要通过两份数据维护：
+主页内容通过 `data/` 目录中的四份 JSON 文件维护。
 
-- `data/site.json`：主页基础信息
-- `data/publications.json`：论文列表
-
-也就是说：
-
-- 想改首页中英文内容、联系方式、栏目顺序、项目介绍、教学和荣誉，优先改 `data/site.json`
-- 想改论文列表，改 `data/publications.json`
-- `src/_data/site.js` 只是读取 `data/site.json` 的入口，一般不用直接改
-- `src/_data/publications.js` 只是读取 `data/publications.json` 的入口，一般也不用直接改
+- [site.json](./data/site.json) 存放个人简介、联系方式、课题组网址和栏目文案等相对固定的信息。
+- [projects.json](./data/projects.json) 存放中英文研究项目。
+- [publications.json](./data/publications.json) 存放中英文页面共用的论文列表。
+- [patents.json](./data/patents.json) 存放中英文专利与著述。
 
 ## 推荐修改位置
 
@@ -28,8 +23,6 @@
 - 教育经历
 - 工作经历
 - 研究方向
-- 研究项目
-- 专利与著述
 - 教学经历
 - 学术荣誉与服务
 
@@ -41,14 +34,18 @@
 - 删除论文
 - 修改论文标题、作者、期刊、年份、DOI、PDF 链接
 
-### 3. 页面模板
+### 3. 项目、专利与著述
+
+项目和专利各有 `zh` 与 `en` 两个栏目。更新研究项目时，编辑 `projects.json` 中对应语言的 `items`。更新专利与著述时，编辑 `patents.json` 中对应语言的 `panels`。
+
+### 4. 页面模板
 
 如果你要调整首页排版、栏目结构或模块显示逻辑，请编辑：
 
 - [src/_includes/partials/home-page.njk](./src/_includes/partials/home-page.njk)
 - [src/_includes/layouts/base.njk](./src/_includes/layouts/base.njk)
 
-### 4. 样式
+### 5. 样式
 
 如果你要调整颜色、间距、字体、按钮样式，请编辑 [styles.css](./styles.css)。
 
@@ -111,8 +108,4 @@ npm run build
 
 ## 当前实现方式
 
-- 主页数据统一从 `data/site.json` 读取
-- 论文数据统一从 `data/publications.json` 读取
-- `script.js` 也会优先使用这两份数据渲染前端页面
-
-如果以后要继续精简维护流程，可以再考虑把某些栏目拆成更细的 JSON 模块。
+Eleventy 通过 `src/_data/` 读取四份 JSON 文件并生成双语首页。旧版 `script.js` 优先访问对应的 API，API 不可用时直接读取 `data/` 下的文件。

@@ -89,10 +89,23 @@ function serveStatic(res, filePath) {
 
 function routeApi(req, res, pathname) {
   if (pathname === "/api/site") {
-    return sendJson(res, 200, readJson(path.join(DATA_DIR, "site.json")));
+    const site = readJson(path.join(DATA_DIR, "site.json"));
+    const projects = readJson(path.join(DATA_DIR, "projects.json"));
+    const patents = readJson(path.join(DATA_DIR, "patents.json"));
+    for (const [lang, locale] of Object.entries(site.locales)) {
+      locale.sections.projects = projects[lang];
+      locale.sections.patents = patents[lang];
+    }
+    return sendJson(res, 200, site);
   }
   if (pathname === "/api/publications") {
     return sendJson(res, 200, readJson(path.join(DATA_DIR, "publications.json")));
+  }
+  if (pathname === "/api/projects") {
+    return sendJson(res, 200, readJson(path.join(DATA_DIR, "projects.json")));
+  }
+  if (pathname === "/api/patents") {
+    return sendJson(res, 200, readJson(path.join(DATA_DIR, "patents.json")));
   }
   if (pathname === "/health") {
     return sendJson(res, 200, { ok: true });
