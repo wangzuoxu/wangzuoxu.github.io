@@ -1,10 +1,11 @@
 [
   {
+    "id": "EJP78HW6",
     "year": 2026,
     "title": "DOGREAT3D: Multimodal 3D reconstruction of complex mechanical parts with diffusion models and geometric refinement strategies",
     "journal": "Journal of Manufacturing Systems",
     "volume": "86",
-    "pages": "586--599",
+    "pages": "586-599",
     "doi": "10.1016/j.jmsy.2026.03.024",
     "pdf": "papers/Liang et al_2026_Journal of Manufacturing Systems_DOGREAT3D - Multimodal 3D reconstruction of complex mechanical parts with diffusion models and.pdf",
     "kind": "article",
@@ -17,11 +18,12 @@
     ]
   },
   {
+    "id": "M8TX359H",
     "year": 2026,
     "title": "End-to-end multimodal knowledge graph construction for industrial exploded views via attention-guided expert chains",
     "journal": "Journal of Manufacturing Systems",
     "volume": "84",
-    "pages": "85--99",
+    "pages": "85-99",
     "doi": "10.1016/j.jmsy.2025.10.013",
     "pdf": "papers/Liang et al_2026_Journal of Manufacturing Systems_End-to-end multimodal knowledge graph construction for industrial exploded views via.pdf",
     "kind": "article",
@@ -33,29 +35,117 @@
       "Jihong Liu"
     ]
   },
-
   {
+    "id": "bib-trappey2026exploring",
     "year": 2026,
-    "title": "Toward Shared Situational Awareness in Human--AI Hybrid Intelligence: A Survey in High-Risk Aviation Environments",
-    "journal": "Reliability Engineering \\& System Safety",
+    "title": "Exploring advanced human-AI hybrid intelligence solutions now and beyond: a synthesis of the special issue portfolio",
+    "journal": "Journal of Engineering Design",
+    "volume": "",
+    "pages": "1-6",
+    "kind": "editorial",
+    "authors": [
+      "Amy JC Trappey",
+      "Ching-Hung Lee",
+      "Zuoxu Wang",
+      "Fan Li"
+    ]
+  },
+  {
+    "id": "bib-wang2026towards",
+    "year": 2026,
+    "title": "Towards a cognitive product design and manufacturing system: enhancing industrial information integration with KG and/or LLM",
+    "journal": "Advanced Engineering Informatics",
+    "volume": "69",
+    "pages": "103902",
+    "doi": "10.1016/j.aei.2025.103902",
+    "kind": "editorial",
+    "authors": [
+      "Zuoxu Wang",
+      "Xinyu Li",
+      "Ru Wang",
+      "Xingyu Li",
+      "Ang Liu",
+      "Ying Liu"
+    ]
+  },
+  {
+    "id": "bib-li2026toward",
+    "year": 2026,
+    "title": "Toward Shared Situational Awareness in Human-AI Hybrid Intelligence: A Survey in High-Risk Aviation Environments",
+    "journal": "Reliability Engineering & System Safety",
     "volume": "",
     "pages": "112363",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Donglin Li",
+      "Mingrui Li",
+      "Zuoxu Wang",
+      "Fan Li"
+    ]
   },
   {
+    "id": "bib-zuoxu2025product",
     "year": 2026,
-    "title": "Towards a cognitive product design and manufacturing system:: enhancing industrial information integration with KG and/or LLM",
-    "journal": "",
-    "volume": "",
-    "pages": "",
-    "doi": "",
-    "pdf": "",
-    "kind": "misc"
+    "title": "A Product Patent Knowledge Mining and Recommendation Method Based on Few-Shot Feature Extraction and Cross-Citation Network",
+    "journal": "Journal of Mechanical Engineering",
+    "volume": "62",
+    "pages": "492-504",
+    "doi": "10.3901/JME.260100",
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Mingrui Li",
+      "Muye Zhang",
+      "Jihong Liu"
+    ]
   },
- 
   {
+    "id": "bib-xie2026lightweight",
+    "year": 2026,
+    "title": "A lightweight EEG-based cognitive state recognition method integrating vision transformer and genetic algorithms for multi-tasking product design",
+    "journal": "Journal of Engineering Design",
+    "volume": "",
+    "pages": "1-29",
+    "kind": "article",
+    "authors": [
+      "Xizhuo Xie",
+      "Zuoxu Wang",
+      "Huiyu Li",
+      "Mingrui Li"
+    ]
+  },
+  {
+    "id": "bib-zhang2026lightweight",
+    "year": 2026,
+    "title": "Lightweight Drift-Resistant Indoor Localization with Short-Term LIO Odometry and Long-Term RGB-D Factor-Graph Consistency",
+    "journal": "Procedia CIRP",
+    "volume": "147",
+    "pages": "624-629",
+    "kind": "article",
+    "authors": [
+      "Ze Zhang",
+      "Zhijie Yan",
+      "Shufei Li",
+      "Zuoxu Wang"
+    ]
+  },
+  {
+    "id": "bib-yao2026novel",
+    "year": 2026,
+    "title": "A novel point cloud and attribute adjacency graph integrated machining feature recognition approach",
+    "journal": "Procedia CIRP",
+    "volume": "147",
+    "pages": "648-654",
+    "kind": "article",
+    "authors": [
+      "Junkai Yao",
+      "Xinxin Liang",
+      "Jihong Liu",
+      "Zuoxu Wang"
+    ]
+  },
+  {
+    "id": "HBWBHWUR",
     "year": 2025,
     "title": "A multi-task engineering design intention recognition approach based on Vision Transformer and EEG data",
     "journal": "Advanced Engineering Informatics",
@@ -72,11 +162,12 @@
     ]
   },
   {
+    "id": "3QAMYIUR",
     "year": 2025,
     "title": "A survey of large language model-augmented knowledge graphs for advanced complex product design",
     "journal": "Journal of Manufacturing Systems",
     "volume": "80",
-    "pages": "883--901",
+    "pages": "883-901",
     "doi": "10.1016/j.jmsy.2025.04.016",
     "pdf": "papers/Liang et al_2025_Journal of Manufacturing Systems_A survey of large language model-augmented knowledge graphs for advanced complex product design.pdf",
     "kind": "article",
@@ -86,16 +177,16 @@
       "Jihong Liu"
     ]
   },
-  
   {
+    "id": "QXMUQZTH",
     "year": 2025,
     "title": "An Automated SysML-Based Surrogate Model Construction Approach for Product CAD",
-    "journal": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
-    "volume": "89206",
+    "journal": "Proceedings of the ASME 2025 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference. Volume 2A: 45th Computers and Information in Engineering Conference (CIE)",
+    "volume": "2A",
     "pages": "V02AT02A032",
     "doi": "10.1115/DETC2025-168774",
     "pdf": "papers/Xie et al_2025_An Automated SysML-Based Surrogate Model Construction Approach for Product CAD.pdf",
-    "kind": "inproceedings",
+    "kind": "conference",
     "authors": [
       "Yanling Xie",
       "Jihong Liu",
@@ -105,11 +196,12 @@
     ]
   },
   {
+    "id": "MXAN8T5T",
     "year": 2025,
-    "title": "Dynamic open-vocabulary 3d scene graphs for long-term language-guided mobile manipulation",
+    "title": "Dynamic Open-Vocabulary 3D Scene Graphs for Long-Term Language-Guided Mobile Manipulation",
     "journal": "IEEE Robotics and Automation Letters",
-    "volume": "",
-    "pages": "",
+    "volume": "10",
+    "pages": "4252-4259",
     "doi": "10.1109/LRA.2025.3547643",
     "pdf": "papers/Yan et al_2025_Dynamic Open-Vocabulary 3D Scene Graphs for Long-Term Language-Guided Mobile Manipulation.pdf",
     "kind": "article",
@@ -125,6 +217,7 @@
     ]
   },
   {
+    "id": "PZF7YBRC",
     "year": 2025,
     "title": "IndVisSGG: VLM-based scene graph generation for industrial spatial intelligence",
     "journal": "Advanced Engineering Informatics",
@@ -141,13 +234,13 @@
     ]
   },
   {
+    "id": "NIUSYPUB",
     "year": 2025,
     "title": "Intelligent design exploration method for complex engineered system architecture generation",
     "journal": "Journal of Engineering Design",
     "volume": "36",
-    "pages": "797--835",
+    "pages": "797-835",
     "doi": "10.1080/09544828.2024.2362588",
-    "pdf": "",
     "kind": "article",
     "authors": [
       "Ru Wang",
@@ -159,11 +252,12 @@
     ]
   },
   {
+    "id": "SNFJTTRW",
     "year": 2025,
     "title": "Intelligent design of reconfigurable flexible assembly fixture for aircraft panels based on smart composite jig model and knowledge graph",
     "journal": "Journal of Engineering Design",
     "volume": "36",
-    "pages": "672--706",
+    "pages": "672-706",
     "doi": "10.1080/09544828.2024.2345696",
     "pdf": "papers/Meng et al_2025_Intelligent design of reconfigurable flexible assembly fixture for aircraft panels based on smart.pdf",
     "kind": "article",
@@ -176,23 +270,13 @@
     ]
   },
   {
-    "year": 2025,
-    "title": "Knowledge graph with deep reinforcement learning for intelligent generation of machining process design",
-    "journal": "Journal of Engineering Design",
-    "volume": "36",
-    "pages": "2072--2106",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
-  },
-  {
+    "id": "KT7TLMRD",
     "year": 2025,
     "title": "Leveraging deep reinforcement learning for design space exploration with multi-fidelity surrogate model",
     "journal": "Journal of Engineering Design",
     "volume": "36",
-    "pages": "880--919",
+    "pages": "880-919",
     "doi": "10.1080/09544828.2024.2366686",
-    "pdf": "",
     "kind": "article",
     "authors": [
       "Haokun Li",
@@ -204,11 +288,12 @@
     ]
   },
   {
+    "id": "W7QKCXA2",
     "year": 2025,
     "title": "Promoting knowledge recommendation in innovative engineering design: a BERT-GAT-based patent representation learning approach",
     "journal": "Journal of Engineering Design",
     "volume": "36",
-    "pages": "1425--1450",
+    "pages": "1425-1450",
     "doi": "10.1080/09544828.2024.2339713",
     "pdf": "papers/Li et al_2025_Promoting knowledge recommendation in innovative engineering design - a BERT-GAT-based patent.pdf",
     "kind": "article",
@@ -221,6 +306,7 @@
     ]
   },
   {
+    "id": "QUZSWLI5",
     "year": 2025,
     "title": "Rapid generation method of process routes based on multi-agent collaboration with LLMs",
     "journal": "Advanced Engineering Informatics",
@@ -239,16 +325,7 @@
     ]
   },
   {
-    "year": 2025,
-    "title": "Scene Graph-Guided Rapid Construction of Industrial Multimodal Knowledge Graphs",
-    "journal": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
-    "volume": "89206",
-    "pages": "V02AT02A052",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
+    "id": "YMW5WQMZ",
     "year": 2025,
     "title": "Towards a self-cognitive complex product design system: A fine-grained multi-modal feature recognition and semantic understanding approach using large language models in mechanical engineering",
     "journal": "Advanced Engineering Informatics",
@@ -264,6 +341,7 @@
     ]
   },
   {
+    "id": "X5PAC42J",
     "year": 2025,
     "title": "Towards cognitive intelligence-enabled product design: The evolution, state-of-the-art, and future of AI-enabled product design",
     "journal": "Journal of Industrial Information Integration",
@@ -282,8 +360,9 @@
     ]
   },
   {
+    "id": "MEGK72LL",
     "year": 2025,
-    "title": "VLM-MSGraph: Vision language model-enabled multi-hierarchical scene graph for robotic assembly",
+    "title": "VLM-MSGraph: Vision Language Model-enabled Multi-hierarchical Scene Graph for robotic assembly",
     "journal": "Robotics and Computer-Integrated Manufacturing",
     "volume": "94",
     "pages": "102978",
@@ -298,11 +377,78 @@
     ]
   },
   {
+    "id": "bib-hua2025knowledge",
+    "year": 2025,
+    "title": "Knowledge graph with deep reinforcement learning for intelligent generation of machining process design",
+    "journal": "Journal of Engineering Design",
+    "volume": "36",
+    "pages": "2072-2106",
+    "kind": "article",
+    "authors": [
+      "Yiwei Hua",
+      "Ru Wang",
+      "Zuoxu Wang",
+      "Guoxin Wang",
+      "Yan Yan"
+    ]
+  },
+  {
+    "id": "bib-wang2025advancements",
+    "year": 2025,
+    "title": "Advancements in knowledge graphs (KGs) for engineering design",
+    "journal": "Journal of Engineering Design",
+    "volume": "36",
+    "pages": "1065-1068",
+    "kind": "editorial",
+    "authors": [
+      "Zuoxu Wang",
+      "Xinyu Li",
+      "Binyang Song",
+      "Ang Liu",
+      "Ying Liu",
+      "Petri Helo"
+    ]
+  },
+  {
+    "id": "bib-liang2025scene",
+    "year": 2025,
+    "title": "Scene Graph-Guided Rapid Construction of Industrial Multimodal Knowledge Graphs",
+    "journal": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
+    "volume": "89206",
+    "pages": "V02AT02A052",
+    "kind": "conference",
+    "authors": [
+      "Xinxin Liang",
+      "Zuoxu Wang",
+      "Mingrui Li",
+      "Junkai Yao",
+      "Jihong Liu"
+    ]
+  },
+  {
+    "id": "bib-li5434094advancing",
+    "year": 2025,
+    "title": "Advancing cognitive intelligence in complex product design: Method and system for design intention-driven knowledge recommendation",
+    "journal": "SSRN",
+    "volume": "",
+    "pages": "",
+    "doi": "10.2139/ssrn.5434094",
+    "kind": "preprint",
+    "authors": [
+      "Mingrui Li",
+      "Zuoxu Wang",
+      "Fan Li",
+      "Jihong Liu",
+      "Chun-Hsien Chen"
+    ]
+  },
+  {
+    "id": "RV8XHVDG",
     "year": 2024,
     "title": "A multi-hierarchical aggregation-based graph convolutional network for industrial knowledge graph embedding towards cognitive intelligent manufacturing",
     "journal": "Journal of Manufacturing Systems",
     "volume": "76",
-    "pages": "320--332",
+    "pages": "320-332",
     "doi": "10.1016/j.jmsy.2024.08.012",
     "pdf": "papers/Liu et al_2024_Journal of Manufacturing Systems_A multi-hierarchical aggregation-based graph convolutional network for industrial knowledge graph.pdf",
     "kind": "article",
@@ -313,11 +459,12 @@
     ]
   },
   {
+    "id": "UQAHKSLV",
     "year": 2024,
     "title": "A survey of LLM-augmented knowledge graph construction and application in complex product design",
     "journal": "Procedia CIRP",
     "volume": "128",
-    "pages": "870--875",
+    "pages": "870-875",
     "doi": "10.1016/j.procir.2024.07.069",
     "pdf": "papers/Liang et al_2024_Procedia CIRP_A survey of LLM-augmented knowledge graph construction and application in complex product design.pdf",
     "kind": "article",
@@ -329,313 +476,526 @@
     ]
   },
   {
-    "year": 2024,
-    "title": "Large language model for humanoid cognition in proactive human-robot collaboration",
-    "journal": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
-    "volume": "",
-    "pages": "540--545",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
-    "year": 2024,
-    "title": "ManufVisSGG: A vision-language-model approach for cognitive scene graph generation in manufacturing systems",
-    "journal": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
-    "volume": "",
-    "pages": "1632--1637",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
+    "id": "bib-li2024unveiling",
     "year": 2024,
     "title": "Unveiling Designers' Cognitive States in Early Engineering Design Stages: An Autoencoder-DNN Approach based on EEG Data",
     "journal": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
     "volume": "",
-    "pages": "1361--1366",
-    "doi": "",
+    "pages": "1361-1366",
     "pdf": "papers/Li et al_2024_Unveiling Designers' Cognitive States in Early Engineering Design Stages - An Autoencoder-DNN.pdf",
-    "kind": "inproceedings"
+    "kind": "conference",
+    "authors": [
+      "Mingrui Li",
+      "Zuoxu Wang",
+      "Fan Li",
+      "Jihong Liu"
+    ]
   },
   {
-    "year": 2023,
-    "title": "Exploiting patent documents for cross-domain knowledge transfer in innovative engineering design: A Doc2Vec-GAT-based approach",
-    "journal": "2023 IEEE 19th International Conference on Automation Science and Engineering (CASE)",
+    "id": "bib-yan2024manufvissgg",
+    "year": 2024,
+    "title": "ManufVisSGG: A vision-language-model approach for cognitive scene graph generation in manufacturing systems",
+    "journal": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
     "volume": "",
-    "pages": "1--6",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "pages": "1632-1637",
+    "kind": "conference",
+    "authors": [
+      "Zhijie Yan",
+      "Zuoxu Wang",
+      "Shufei Li",
+      "Mingrui Li",
+      "Xinxin Liang",
+      "Jihong Liu"
+    ]
   },
   {
+    "id": "bib-li2024large",
+    "year": 2024,
+    "title": "Large language model for humanoid cognition in proactive human-robot collaboration",
+    "journal": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
+    "volume": "",
+    "pages": "540-545",
+    "kind": "conference",
+    "authors": [
+      "Shufei Li",
+      "Zuoxu Wang",
+      "Zhijie Yan",
+      "Yiping Gao",
+      "Han Jiang",
+      "Pai Zheng"
+    ]
+  },
+  {
+    "id": "bib-zhang2023hybrid",
     "year": 2023,
     "title": "Hybrid sensing-based approach for the monitoring and maintenance of shared manufacturing resources",
     "journal": "International Journal of Production Research",
     "volume": "61",
-    "pages": "3849--3867",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "pages": "3849-3867",
+    "kind": "article",
+    "authors": [
+      "Geng Zhang",
+      "Chun-Hsien Chen",
+      "Bufan Liu",
+      "Xinyu Li",
+      "Zuoxu Wang"
+    ]
   },
   {
+    "id": "bib-li2023proactive",
     "year": 2023,
-    "title": "Int2: Interactive trajectory prediction at intersections",
-    "journal": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
-    "volume": "",
-    "pages": "8536--8547",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
-    "year": 2023,
-    "title": "Proactive human--robot collaboration: Mutual-cognitive, predictable, and self-organising perspectives",
+    "title": "Proactive human-robot collaboration: Mutual-cognitive, predictable, and self-organising perspectives",
     "journal": "Robotics and Computer-Integrated Manufacturing",
     "volume": "81",
     "pages": "102510",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Shufei Li",
+      "Pai Zheng",
+      "Sichao Liu",
+      "Zuoxu Wang",
+      "Xi Vincent Wang",
+      "Lianyu Zheng",
+      "Lihui Wang"
+    ]
   },
   {
+    "id": "bib-li2023exploiting",
+    "year": 2023,
+    "title": "Exploiting patent documents for cross-domain knowledge transfer in innovative engineering design: A Doc2Vec-GAT-based approach",
+    "journal": "2023 IEEE 19th International Conference on Automation Science and Engineering (CASE)",
+    "volume": "",
+    "pages": "1-6",
+    "kind": "conference",
+    "authors": [
+      "Mingrui Li",
+      "Zuoxu Wang",
+      "Zhijie Yan",
+      "Jihong Liu"
+    ]
+  },
+  {
+    "id": "T3AZ6NLZ",
     "year": 2022,
     "title": "A hypergraph-based approach for context-aware smart product-service system configuration",
-    "journal": "Computers \\& Industrial Engineering",
+    "journal": "Computers & Industrial Engineering",
     "volume": "163",
     "pages": "107816",
-    "doi": "",
+    "doi": "10.1016/j.cie.2021.107816",
     "pdf": "papers/Wang et al_2022_Computers & Industrial Engineering_A hypergraph-based approach for context-aware smart product-service system configuration.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Pai Zheng",
+      "Xinyu Li",
+      "Wenyan Song"
+    ]
   },
   {
+    "id": "F9IMSBNJ",
     "year": 2022,
-    "title": "Dynamic scene graph for mutual-cognition generation in proactive human-robot collaboration",
-    "journal": "Procedia Cirp",
+    "title": "Dynamic Scene Graph for Mutual-Cognition Generation in Proactive Human-Robot Collaboration",
+    "journal": "Procedia CIRP",
     "volume": "107",
-    "pages": "943--948",
-    "doi": "",
+    "pages": "943-948",
+    "doi": "10.1016/j.procir.2022.05.089",
     "pdf": "papers/Li et al_2022_Dynamic Scene Graph for Mutual-Cognition Generation in Proactive Human-Robot Collaboration.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Shufei Li",
+      "Pai Zheng",
+      "Zuoxu Wang",
+      "Junming Fan",
+      "Lihui Wang"
+    ]
   },
   {
+    "id": "9LBEPGQ7",
     "year": 2022,
     "title": "Implications of data-driven product design: From information age towards intelligence age",
     "journal": "Advanced Engineering Informatics",
     "volume": "54",
     "pages": "101793",
-    "doi": "",
+    "doi": "10.1016/j.aei.2022.101793",
     "pdf": "papers/Wang et al_2022_Advanced Engineering Informatics_Implications of data-driven product design - From information age towards intelligence age.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Pai Zheng",
+      "Xinyu Li",
+      "Chun-Hsien Chen"
+    ]
   },
   {
+    "id": "M4WD3TUB",
     "year": 2022,
-    "title": "The evolution, framework, and future of cognitive intelligence-enabled product design",
+    "title": "The Evolution, Framework, and Future of Cognitive Intelligence-enabled Product Design",
     "journal": "Procedia CIRP",
     "volume": "109",
-    "pages": "526--531",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "pages": "526-531",
+    "doi": "10.1016/j.procir.2022.05.289",
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Jihong Liu",
+      "Lianyu Zheng"
+    ]
   },
   {
-    "year": 2021,
-    "title": "A Hypergraph-Based Knowledge Representation Model for Smart Product-Service System Development",
-    "journal": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
-    "volume": "85376",
-    "pages": "V002T02A055",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
+    "id": "4XSW4BBB",
     "year": 2021,
     "title": "A context-aware concept evaluation approach based on user experiences for smart product-service systems design iteration",
     "journal": "Advanced Engineering Informatics",
     "volume": "50",
-    "pages": "101394",
-    "doi": "",
+    "pages": "",
+    "doi": "10.1016/j.aei.2021.101394",
     "pdf": "papers/Wang et al_2021_Adv. Eng. Inform._A context-aware concept evaluation approach based on user experiences for smart product-service.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Xinyu Li",
+      "Pai Zheng",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "CPLD6QGW",
     "year": 2021,
     "title": "A data-driven reversible framework for achieving Sustainable Smart product-service systems",
     "journal": "Journal of Cleaner Production",
     "volume": "279",
     "pages": "123618",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "doi": "10.1016/j.jclepro.2020.123618",
+    "kind": "article",
+    "authors": [
+      "Xinyu Li",
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Pai Zheng"
+    ]
   },
   {
+    "id": "2IJUMCPU",
     "year": 2021,
-    "title": "A graph-based context-aware requirement elicitation approach in smart product-service systems",
-    "journal": "International Journal of Production Research",
-    "volume": "59",
-    "pages": "635--651",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "title": "A Hypergraph-Based Knowledge Representation Model for Smart Product-Service System Development",
+    "journal": "ASME 2021 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
+    "volume": "2",
+    "pages": "",
+    "doi": "10.1115/detc2021-66732",
+    "kind": "conference",
+    "authors": [
+      "Zuoxu Wang",
+      "Xinyu Li",
+      "Chun-Hsien Chen",
+      "Pai Zheng"
+    ]
   },
   {
+    "id": "6EB6KD99",
     "year": 2021,
     "title": "Exploiting knowledge graphs in industrial products and services: A survey of key aspects, challenges, and future perspectives",
     "journal": "Computers in Industry",
     "volume": "129",
     "pages": "103449",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "doi": "10.1016/j.compind.2021.103449",
+    "kind": "article",
+    "authors": [
+      "Xinyu Li",
+      "Mengtao Lyu",
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Pai Zheng"
+    ]
   },
   {
+    "id": "WA3BTWD8",
     "year": 2021,
     "title": "Exploration of the digital innovation process in the smart product-service system",
-    "journal": "International Design Engineering Technical Conferences and Computers and Information in Engineering Conference",
-    "volume": "85376",
-    "pages": "V002T02A058",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "journal": "41st Computers and Information in Engineering Conference, CIE 2021, Held as Part of the ASME 2021 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference, IDETC-CIE 2021, August 17, 2021 - August 19, 2021",
+    "volume": "2",
+    "pages": "Computers and Information in Engineering Division; Design Engineering Division",
+    "doi": "10.1115/DETC2021-70848",
+    "kind": "conference",
+    "authors": [
+      "Haneen A. F. Saymeh",
+      "Xiangying Zhang",
+      "Tao Peng",
+      "Renzhong Tang",
+      "Zuoxu Wang",
+      "Pai Zheng"
+    ]
   },
   {
+    "id": "2Y54CXUS",
     "year": 2021,
-    "title": "Smart product-service systems",
-    "journal": "Elsevier",
+    "title": "Smart Product-Service Systems",
+    "journal": "Elsevier-Health Science",
     "volume": "",
     "pages": "",
-    "doi": "",
-    "pdf": "",
-    "kind": "misc"
+    "kind": "book",
+    "authors": [
+      "Pai Zheng",
+      "Chun-Hsien Chen",
+      "Zuoxu Wang"
+    ]
   },
   {
-    "year": 2020,
-    "title": "A closed-loop context-aware framework for sustainable smart PSS development",
-    "journal": "2020 IEEE 16th International Conference on Automation Science and Engineering (CASE)",
+    "id": "bib-wang2021graph",
+    "year": 2021,
+    "title": "A graph-based context-aware requirement elicitation approach in smart product-service systems",
+    "journal": "International Journal of Production Research",
+    "volume": "59",
+    "pages": "635-651",
+    "doi": "10.1080/00207543.2019.1702227",
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Pai Zheng",
+      "Xinyu Li",
+      "Li Pheng Khoo"
+    ]
+  },
+  {
+    "id": "bib-zuoxugraph",
+    "year": 2021,
+    "title": "A GRAPH-BASED METHODOLOGY FOR CONTEXT-AWARE SMART PRODUCT-SERVICE SYSTEM CONCEPT DEVELOPMENT",
+    "journal": "Nanyang Technological University",
     "volume": "",
-    "pages": "311--316",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "pages": "",
+    "kind": "thesis",
+    "authors": [
+      "Zuoxu Wang"
+    ]
   },
   {
+    "id": "G2JJWGT7",
     "year": 2020,
     "title": "A holistic relook at engineering design methodologies for smart product-service systems development",
     "journal": "Journal of Cleaner Production",
     "volume": "272",
     "pages": "122737",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "doi": "10.1016/j.jclepro.2020.122737",
+    "kind": "article",
+    "authors": [
+      "Jing-chen Cong",
+      "Chun-Hsien Chen",
+      "Pai Zheng",
+      "Xinyu Li",
+      "Zuoxu Wang"
+    ]
   },
   {
+    "id": "FUA3CS2T",
     "year": 2020,
-    "title": "A knowledge graph-aided concept--knowledge approach for evolutionary smart product--service system development",
-    "journal": "Journal of Mechanical design",
+    "title": "A Knowledge Graph-Aided Concept–Knowledge Approach for Evolutionary Smart Product–Service System Development",
+    "journal": "Journal of Mechanical Design",
     "volume": "142",
     "pages": "101403",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "doi": "10.1115/1.4046807",
+    "kind": "article",
+    "authors": [
+      "Xinyu Li",
+      "Chun-Hsien Chen",
+      "Pai Zheng",
+      "Zuoxu Wang",
+      "Zuhua Jiang",
+      "Zhixing Jiang"
+    ]
   },
   {
+    "id": "NDQIBQP4",
     "year": 2020,
-    "title": "Evaluating smart PSS solutions with context-awareness in usage phase",
-    "journal": "Transdisciplinary Engineering for Complex Socio-technical Systems--Real-life Applications: Proceedings of the 27th ISTE International Conference on Transdisciplinary Engineering, July 1--July 10, 2020",
+    "title": "Evaluating Smart PSS Solutions with Context-Awareness in Usage Phase",
+    "journal": "27th ISPE International Conference on Transdisciplinary Engineering (TE)",
     "volume": "",
-    "pages": "333--342",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "pages": "",
+    "kind": "conference",
+    "authors": [
+      "Zuoxu Wang",
+      "Xinyu Li",
+      "Chun-Hsien Chen",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "F6XF39BF",
     "year": 2020,
     "title": "Smart product-service system configuration: a novel hypergraph model-based approach",
     "journal": "2020 IEEE 16th International Conference on Automation Science and Engineering (CASE)",
     "volume": "",
-    "pages": "323--328",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "pages": "323-328",
+    "doi": "10.1109/CASE48305.2020.9216890",
+    "kind": "conference",
+    "authors": [
+      "Zuoxu Wang",
+      "Xinyu Li",
+      "Pai Zheng",
+      "Chun-Hsien Chen",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "bib-li2020closed",
+    "year": 2020,
+    "title": "A closed-loop context-aware framework for sustainable smart PSS development",
+    "journal": "2020 IEEE 16th International Conference on Automation Science and Engineering (CASE)",
+    "volume": "",
+    "pages": "311-316",
+    "kind": "conference",
+    "authors": [
+      "Xinyu Li",
+      "Zuoxu Wang",
+      "Pai Zheng",
+      "Tao Peng",
+      "Chun-Hsien Chen"
+    ]
+  },
+  {
+    "id": "6KR5VMVC",
     "year": 2019,
     "title": "A novel data-driven graph-based requirement elicitation framework in the smart product-service system context",
-    "journal": "Advanced engineering informatics",
+    "journal": "Advanced Engineering Informatics",
     "volume": "42",
     "pages": "100983",
-    "doi": "",
+    "doi": "10.1016/j.aei.2019.100983",
     "pdf": "papers/Wang et al_2019_A novel data-driven graph-based requirement elicitation framework in the smart product-service.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Pai Zheng",
+      "Xinyu Li",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "PQCKQHSE",
     "year": 2019,
     "title": "A survey of requirements management in smart product-service systems",
-    "journal": "",
+    "journal": "Transdisciplinary Engineering for Complex Socio-technical Systems",
     "volume": "",
-    "pages": "",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "pages": "613-622",
+    "kind": "book chapter",
+    "authors": [
+      "Zuoxu Wang",
+      "Pai Zheng",
+      "Chun-Hsien Chen",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "HDTZCLZ4",
     "year": 2019,
     "title": "A survey of smart product-service systems: Key aspects, challenges and future perspectives",
-    "journal": "Advanced engineering informatics",
+    "journal": "Advanced Engineering Informatics",
     "volume": "42",
     "pages": "100973",
-    "doi": "",
+    "doi": "10.1016/j.aei.2019.100973",
     "pdf": "papers/Zheng et al_2019_A survey of smart product-service systems - Key aspects, challenges and future perspectives.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Pai Zheng",
+      "Zuoxu Wang",
+      "Chun-Hsien Chen",
+      "Li Pheng Khoo"
+    ]
   },
   {
+    "id": "M34GNIQI",
     "year": 2019,
     "title": "Industrial smart product-service systems solution design via hybrid concerns",
-    "journal": "Procedia Cirp",
+    "journal": "Procedia CIRP",
     "volume": "83",
-    "pages": "187--192",
-    "doi": "",
+    "pages": "187-192",
+    "doi": "10.1016/j.procir.2019.02.129",
     "pdf": "papers/Zheng et al_2019_Procedia CIRP_Industrial smart product-service systems solution design via hybrid concerns.pdf",
-    "kind": "article"
+    "kind": "article",
+    "authors": [
+      "Pai Zheng",
+      "Zuoxu Wang",
+      "Chun-Hsien Chen"
+    ]
   },
   {
+    "id": "GJAENCJT",
     "year": 2019,
-    "title": "Smart product-service systems solution design via hybrid crowd sensing approach",
+    "title": "Smart Product-Service Systems Solution Design via Hybrid Crowd Sensing Approach",
     "journal": "IEEE Access",
     "volume": "7",
-    "pages": "128463--128473",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "pages": "128463-128473",
+    "doi": "10.1109/ACCESS.2019.2939828",
+    "kind": "article",
+    "authors": [
+      "Zheng Pai",
+      "Liu Yang",
+      "Tao Fei",
+      "Wang Zuoxu",
+      "Chen Chun-Hsien"
+    ]
   },
   {
+    "id": "6N3E8EM6",
     "year": 2019,
     "title": "Smart product-service systems: A novel transdisciplinary sociotechnical paradigm",
-    "journal": "Transdisciplinary Engineering for Complex Socio-Technical Systems: Proceedings of the 26th ISTE International Conference on Transdisciplinary Engineering",
+    "journal": "26th ISTE International Conference on Transdisciplinary Engineering,",
     "volume": "10",
-    "pages": "234",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
+    "pages": "234-241",
+    "doi": "10.3233/ATDE190128",
+    "kind": "conference",
+    "authors": [
+      "Pai Zheng",
+      "Zuoxu Wang",
+      "Chun-Hsien Chen"
+    ]
   },
   {
+    "id": "NS25R57E",
     "year": 2018,
-    "title": "An Integrated Computer-Aided Design Environment for Customizing Product/Service Systems.",
-    "journal": "TE",
-    "volume": "",
-    "pages": "469--477",
-    "doi": "",
-    "pdf": "",
-    "kind": "inproceedings"
-  },
-  {
-    "year": 2018,
-    "title": "Knowledge representation and reasoning methods in the concept development of product design: a state-of-the-art review",
-    "journal": "",
+    "title": "A graph-based requirement elicitation approach in the context of smart product-service systems",
+    "journal": "48th International Conference on Computers and Industrial Engineering,",
     "volume": "",
     "pages": "",
-    "doi": "",
-    "pdf": "",
-    "kind": "article"
+    "kind": "conference",
+    "authors": [
+      "Zuoxu Wang",
+      "Pai Zheng",
+      "Chun-Hsien Chen",
+      "Li Pheng Khoo"
+    ]
+  },
+  {
+    "id": "AU9YMLXP",
+    "year": 2018,
+    "title": "An integrated computer-aided design environment for customizing product/service systems",
+    "journal": "Proceedings of 25th ISPE International Conference on Trans Disciplinary Engineering (TE2018), Modena, Italy",
+    "volume": "7",
+    "pages": "469-477",
+    "doi": "10.3233/978-1-61499-898-3-469",
+    "kind": "conference",
+    "authors": [
+      "Ching-Hung Lee",
+      "Chun-Hsien Chen",
+      "Yu-Chi Lee",
+      "ZuoXu Wang"
+    ]
+  },
+  {
+    "id": "JPJL6TQ5",
+    "year": 2018,
+    "title": "Knowledge representation and reasoning methods in the concept development of product design : a state-of-the-art review",
+    "journal": "25th ISPE International Conference on Transdisciplinary Engineering (TE2018)",
+    "volume": "",
+    "pages": "",
+    "doi": "10.3233/978-1-61499-898-3-478",
+    "kind": "conference",
+    "authors": [
+      "Zuoxu Wang",
+      "Pai Zheng",
+      "Ching-Hung Lee",
+      "Chun-Hsien Chen"
+    ]
   }
 ]

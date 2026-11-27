@@ -1,0 +1,57 @@
+{
+  "names": [
+    "王佐旭",
+    "Zuoxu Wang",
+    "Wang Zuoxu",
+    "Wang Z.",
+    "Z. Wang"
+  ],
+  "publicationPdfs": {
+    "EJP78HW6": "papers/Liang et al_2026_Journal of Manufacturing Systems_DOGREAT3D - Multimodal 3D reconstruction of complex mechanical parts with diffusion models and.pdf",
+    "M8TX359H": "papers/Liang et al_2026_Journal of Manufacturing Systems_End-to-end multimodal knowledge graph construction for industrial exploded views via.pdf",
+    "HBWBHWUR": "papers/Li et al_2025_Advanced Engineering Informatics_A multi-task engineering design intention recognition approach based on Vision Transformer and EEG.pdf",
+    "3QAMYIUR": "papers/Liang et al_2025_Journal of Manufacturing Systems_A survey of large language model-augmented knowledge graphs for advanced complex product design.pdf",
+    "QXMUQZTH": "papers/Xie et al_2025_An Automated SysML-Based Surrogate Model Construction Approach for Product CAD.pdf",
+    "MXAN8T5T": "papers/Yan et al_2025_Dynamic Open-Vocabulary 3D Scene Graphs for Long-Term Language-Guided Mobile Manipulation.pdf",
+    "PZF7YBRC": "papers/Wang et al_2025_Advanced Engineering Informatics_IndVisSGG - VLM-based scene graph generation for industrial spatial intelligence.pdf",
+    "SNFJTTRW": "papers/Meng et al_2025_Intelligent design of reconfigurable flexible assembly fixture for aircraft panels based on smart.pdf",
+    "W7QKCXA2": "papers/Li et al_2025_Promoting knowledge recommendation in innovative engineering design - a BERT-GAT-based patent.pdf",
+    "QUZSWLI5": "papers/Xie et al_2025_Advanced Engineering Informatics_Rapid generation method of process routes based on multi-agent collaboration with LLMs.pdf",
+    "YMW5WQMZ": "papers/Liang et al_2025_Advanced Engineering Informatics_Towards a self-cognitive complex product design system - A fine-grained multi-modal feature.pdf",
+    "X5PAC42J": "papers/Wang et al_2025_Towards cognitive intelligence-enabled product design - The evolution, state-of-the-art, and future.pdf",
+    "MEGK72LL": "papers/Li et al_2025_Robotics and Computer-Integrated Manufacturing_VLM-MSGraph - Vision Language Model-enabled Multi-hierarchical Scene Graph for robotic assembly.pdf",
+    "RV8XHVDG": "papers/Liu et al_2024_Journal of Manufacturing Systems_A multi-hierarchical aggregation-based graph convolutional network for industrial knowledge graph.pdf",
+    "UQAHKSLV": "papers/Liang et al_2024_Procedia CIRP_A survey of LLM-augmented knowledge graph construction and application in complex product design.pdf",
+    "bib-li2024unveiling": "papers/Li et al_2024_Unveiling Designers' Cognitive States in Early Engineering Design Stages - An Autoencoder-DNN.pdf",
+    "T3AZ6NLZ": "papers/Wang et al_2022_Computers & Industrial Engineering_A hypergraph-based approach for context-aware smart product-service system configuration.pdf",
+    "F9IMSBNJ": "papers/Li et al_2022_Dynamic Scene Graph for Mutual-Cognition Generation in Proactive Human-Robot Collaboration.pdf",
+    "9LBEPGQ7": "papers/Wang et al_2022_Advanced Engineering Informatics_Implications of data-driven product design - From information age towards intelligence age.pdf",
+    "4XSW4BBB": "papers/Wang et al_2021_Adv. Eng. Inform._A context-aware concept evaluation approach based on user experiences for smart product-service.pdf",
+    "6KR5VMVC": "papers/Wang et al_2019_A novel data-driven graph-based requirement elicitation framework in the smart product-service.pdf",
+    "HDTZCLZ4": "papers/Zheng et al_2019_A survey of smart product-service systems - Key aspects, challenges and future perspectives.pdf",
+    "M34GNIQI": "papers/Zheng et al_2019_Procedia CIRP_Industrial smart product-service systems solution design via hybrid concerns.pdf"
+  },
+  "projectTranslations": {
+    "project-graph-multimodal-design-recommendation": {
+      "titleEn": "Graph-based multimodal design knowledge fusion and perception-aware recommendation",
+      "typeEn": "NSFC Youth Program",
+      "summaryEn": "This project studies design knowledge representation, alignment, association, and context-aware recommendation for multimodal design knowledge fusion."
+    },
+    "project-digital-foundation-manufacturing-service": {
+      "titleEn": "Methods and technologies for a digital-intelligent foundation supporting integrated product design, manufacturing, and service",
+      "typeEn": "Subtask of a national key R&D program",
+      "summaryEn": "For integrated design, manufacturing, and service scenarios, the project studies digital-intelligent infrastructure and collaborative engineering knowledge mechanisms."
+    },
+    "project-model-view-recognition-software": {
+      "titleEn": "Model-view recognition software",
+      "typeEn": "Industry project",
+      "summaryEn": "An automatic model and view recognition tool for engineering design scenarios, enabling fast retrieval, understanding, and visualization."
+    }
+  },
+  "patentTitles": {
+    "pat-cn119832157b": "A 3D design assistance method based on multimodal inputs and intelligent optimization",
+    "pat-cn118537705b": "A method and system for precise gear image recognition using multimodal models",
+    "pat-cn118446290a": "A method and system for automated multimodal knowledge graph generation",
+    "pat-cn116894087a": "A cross-domain patent recommendation method and system integrating Doc2Vec and GAT"
+  }
+}

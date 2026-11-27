@@ -7,10 +7,17 @@
       {
         "title": "已公开专利",
         "items": [
-          "一种基于多模态输入与智能优化的 3D 设计辅助方法，王佐旭，梁欣欣，2025，已公开。",
-          "一种使用多模态模型进行齿轮图像精准识别的方法及系统，王佐旭，梁欣欣，2024，已公开。",
-          "一种多模态知识图谱自动化生成方法及系统，王佐旭，鄢智杰，2024，已公开。",
-          "一种融合 Doc2vec 和 GAT 的专利跨领域推荐方法及系统，王佐旭，李明睿，2023，已公开。"
+          "一种融合Doc2vec和GAT的专利跨领域推荐方法及系统，CN116894087B，王佐旭、李明睿，2026，授权。",
+          "工业爆炸图知识图谱构建方法和装置、系统、存储介质，CN122242684A，王佐旭、梁欣欣，2026，已公开。",
+          "一种基于多任务图神经网络融合点云-属性邻接图信息的加工特征识别方法及系统，CN121392822A，王佐旭、姚钧恺，2026，已公开。",
+          "参数化设计生成与一致性校核方法和装置、存储介质，CN122241918A，王佐旭、梁欣欣，2026，已公开。",
+          "一种面向AI辅助CAD修改的推进判断支持方法和装置，CN122389124A，王佐旭、梁欣欣，2026，已公开。",
+          "认知状态识别方法和装置、系统、存储介质，CN122250930A，王佐旭、谢熙卓，2026，已公开。",
+          "一种使用多模态模型进行齿轮图像精准识别的方法及系统，CN118537705B，王佐旭、梁欣欣，2025，授权。",
+          "一种面向产品CAD模型的代理模型自动构建方法，CN120337556A，刘继红、谢艳玲、王佐旭，2025，已公开。",
+          "一种基于模型特征识别的工艺推送方法，CN121210533A，孙连胜、王佐旭、刘金山、谭益梅、王家修，2025，已公开。",
+          "一种基于多模态输入与智能优化的3D设计辅助方法，CN119832157B，王佐旭、梁欣欣，2025，授权。",
+          "一种多模态知识图谱自动化生成方法及系统，CN118446290A，王佐旭、鄢智杰，2024，已公开。"
         ]
       },
       {
@@ -30,10 +37,17 @@
       {
         "title": "Published Patents",
         "items": [
-          "A 3D design assistance method based on multimodal inputs and intelligent optimization, Zuoxu Wang, Xinxin Liang, 2025, published.",
-          "A method and system for precise gear image recognition using multimodal models, Zuoxu Wang, Xinxin Liang, 2024, published.",
-          "A method and system for automated multimodal knowledge graph generation, Zuoxu Wang, Zhijie Shao, 2024, published.",
-          "A cross-domain patent recommendation method and system integrating Doc2Vec and GAT, Zuoxu Wang, Mingrui Li, 2023, published."
+          "A cross-domain patent recommendation method and system integrating Doc2Vec and GAT, CN116894087B, 王佐旭, 李明睿, 2026, Granted.",
+          "工业爆炸图知识图谱构建方法和装置、系统、存储介质, CN122242684A, 王佐旭, 梁欣欣, 2026, Pending.",
+          "一种基于多任务图神经网络融合点云-属性邻接图信息的加工特征识别方法及系统, CN121392822A, 王佐旭, 姚钧恺, 2026, Pending.",
+          "参数化设计生成与一致性校核方法和装置、存储介质, CN122241918A, 王佐旭, 梁欣欣, 2026, Pending.",
+          "一种面向AI辅助CAD修改的推进判断支持方法和装置, CN122389124A, 王佐旭, 梁欣欣, 2026, Pending.",
+          "认知状态识别方法和装置、系统、存储介质, CN122250930A, 王佐旭, 谢熙卓, 2026, Pending.",
+          "A method and system for precise gear image recognition using multimodal models, CN118537705B, 王佐旭, 梁欣欣, 2025, Granted.",
+          "一种面向产品CAD模型的代理模型自动构建方法, CN120337556A, 刘继红, 谢艳玲, 王佐旭, 2025, Pending.",
+          "一种基于模型特征识别的工艺推送方法, CN121210533A, 孙连胜, 王佐旭, 刘金山, 谭益梅, 王家修, 2025, Pending.",
+          "A 3D design assistance method based on multimodal inputs and intelligent optimization, CN119832157B, 王佐旭, 梁欣欣, 2025, Granted.",
+          "A method and system for automated multimodal knowledge graph generation, CN118446290A, 王佐旭, 鄢智杰, 2024, Pending."
         ]
       },
       {

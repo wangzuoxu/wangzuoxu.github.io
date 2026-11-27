@@ -3,25 +3,53 @@ name: Deploy Eleventy site to GitHub Pages
 on:
   push:
     branches: ["main"]
+  schedule:
+    - cron: "23 1 * * *"
   workflow_dispatch:
-
-permissions:
-  contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  build:
+  sync_due:
     runs-on: ubuntu-latest
+    permissions: {}
+    outputs:
+      run_sync: ${{ steps.check.outputs.run_sync }}
+    steps:
+      - name: Check the 48-hour interval
+        id: check
+        shell: bash
+        run: |
+          # Use UTC days since the Unix epoch so the cadence survives month boundaries.
+          utc_day=$(( $(date -u +%s) / 86400 ))
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]] || (( utc_day % 2 == 0 )); then
+            echo "run_sync=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: sync_due
+    if: github.ref == 'refs/heads/main' && needs.sync_due.outputs.run_sync == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
     env:
       ELEVENTY_PATH_PREFIX: ${{ endsWith(github.event.repository.name, '.github.io') && '/' || format('/{0}/', github.event.repository.name) }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Checkout IID data source
+        uses: actions/checkout@v4
+        with:
+          repository: iidgroup/iidgroup.github.io
+          ref: main
+          path: .iid-source
+          persist-credentials: false
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -34,8 +62,20 @@ jobs:
       - name: Install dependencies
         run: npm install --no-audit --no-fund
 
+      - name: Sync IID data
+        run: npm run sync:iid -- .iid-source/data
+
       - name: Build site
         run: npm run build
+
+      - name: Save synchronized JSON
+        shell: bash
+        run: |
+          git add -- data/projects.json data/publications.json data/patents.json
+          if ! git diff --cached --quiet; then
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Sync IID group data"
+            git push origin HEAD:main
+          fi
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
@@ -44,6 +84,9 @@ jobs:
 
   deploy:
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -5,29 +5,67 @@
     "title": "研究项目",
     "items": [
       {
-        "meta": "2023 - 2025",
-        "title": "基于图网络的多模态设计知识融合与感知推荐方法",
-        "tag": "国家自然科学基金青年项目 · 主持",
-        "text": "面向多模态设计知识融合与推荐，研究设计知识的表示、对齐、关联和上下文感知推荐。",
-        "open": true
+        "meta": "2027 - 2030",
+        "title": "强弱约束引导的机械产品三维***模型可编辑程序化生成方法研究",
+        "tag": "国家自然科学基金项目 · 主持",
+        "text": "研究强弱约束引导的机械产品三维模型可编辑程序化生成方法。",
+        "href": "https://iidgroup.github.io/project.html?id=project-editable-3d-model-generation"
       },
       {
-        "meta": "2023 - 2025",
-        "title": "基于认知智能的复杂产品设计方法",
-        "tag": "国家级青年人才项目 · 主持",
-        "text": "研究认知智能赋能复杂产品设计的方法、系统与应用，面向需求理解、概念生成和方案优化。"
+        "meta": "2026",
+        "title": "基于生成式预训练大模型的*结构件辅助设计技术（2026年度）",
+        "tag": "中央高校基本科研业务费 · 主持",
+        "text": "研究基于生成式预训练大模型的结构件辅助设计技术。",
+        "href": "https://iidgroup.github.io/project.html?id=project-generative-model-assisted-design-2026"
       },
       {
-        "meta": "2025 - 2027",
-        "title": "支撑产品设计 / 制造 / 服务一体化的数智化底座构建方法与技术",
-        "tag": "国家重点研发项目子任务 · 主持",
-        "text": "面向设计、制造与服务一体化场景，研究数字智能基础设施与工程知识协同机制。"
+        "meta": "2026 - 2027",
+        "title": "工装自动化设计系统开发",
+        "tag": "企事业单位委托科技项目 · 主持",
+        "text": "开发面向工装设计的自动化系统。",
+        "href": "https://iidgroup.github.io/project.html?id=project-tooling-design-automation"
       },
       {
         "meta": "2025",
         "title": "模型视图识别软件",
-        "tag": "企业项目 · 主持",
-        "text": "面向工程设计场景的模型与视图自动识别工具，支持快速检索、理解和可视化。"
+        "tag": "企事业单位委托科技项目 · 主持",
+        "text": "主持模型视图识别软件项目，开展模型视图识别相关研发。",
+        "href": "https://iidgroup.github.io/project.html?id=project-model-view-recognition-software"
+      },
+      {
+        "meta": "2024 - 2027",
+        "title": "支撑产品设计/制造/服务一体化的数智化底座构建方法与技术",
+        "tag": "国家重点研发计划 · 主持",
+        "text": "主持国家重点研发计划项目，开展产品设计/制造/服务一体化的数智化底座构建方法与技术研究。",
+        "href": "https://iidgroup.github.io/project.html?id=project-digital-foundation-manufacturing-service"
+      },
+      {
+        "meta": "2024 - 2027",
+        "title": "二〇二四**计划——王佐旭",
+        "tag": "国务院其他部门 · 主持",
+        "text": "主持国家级青年人才项目，围绕相关研究方向持续推进。",
+        "href": "https://iidgroup.github.io/project.html?id=project-national-youth-talent-2024"
+      },
+      {
+        "meta": "2023",
+        "title": "支持**型**设计的专利推荐方法研究",
+        "tag": "国务院其他部门 · 主持",
+        "text": "主持支持型设计的专利推荐方法研究项目，聚焦专利推荐与设计支持。",
+        "href": "https://iidgroup.github.io/project.html?id=project-patent-recommendation-design"
+      },
+      {
+        "meta": "2023 - 2025",
+        "title": "二〇二三**计划——王佐旭",
+        "tag": "国务院其他部门 · 主持",
+        "text": "主持国家级青年人才项目，围绕相关研究方向持续推进。",
+        "href": "https://iidgroup.github.io/project.html?id=project-national-youth-talent-2023"
+      },
+      {
+        "meta": "2023 - 2025",
+        "title": "基于图网络的多模态设计知识融合与感知推荐方法研究",
+        "tag": "国家自然科学基金项目 · 主持",
+        "text": "主持国家自然科学基金项目，围绕图网络的多模态设计知识融合与感知推荐方法开展研究。",
+        "href": "https://iidgroup.github.io/project.html?id=project-graph-multimodal-design-recommendation"
       }
     ]
   },
@@ -37,29 +75,67 @@
     "title": "Research Projects",
     "items": [
       {
-        "meta": "2023 - 2025",
-        "title": "Graph-based multimodal design knowledge fusion and perception-aware recommendation",
-        "tag": "NSFC Youth Program · PI",
-        "text": "This project studies design knowledge representation, alignment, association, and context-aware recommendation for multimodal design knowledge fusion.",
-        "open": true
+        "meta": "2027 - 2030",
+        "title": "强弱约束引导的机械产品三维***模型可编辑程序化生成方法研究",
+        "tag": "国家自然科学基金项目 · PI",
+        "text": "研究强弱约束引导的机械产品三维模型可编辑程序化生成方法。",
+        "href": "https://iidgroup.github.io/project.html?id=project-editable-3d-model-generation"
       },
       {
-        "meta": "2023 - 2025",
-        "title": "Complex product design methods based on cognitive intelligence",
-        "tag": "National-level youth talent program · PI",
-        "text": "We develop methods, systems, and applications of cognitive intelligence for complex product design, targeting requirement understanding, concept generation, and scheme optimization."
+        "meta": "2026",
+        "title": "基于生成式预训练大模型的*结构件辅助设计技术（2026年度）",
+        "tag": "中央高校基本科研业务费 · PI",
+        "text": "研究基于生成式预训练大模型的结构件辅助设计技术。",
+        "href": "https://iidgroup.github.io/project.html?id=project-generative-model-assisted-design-2026"
       },
       {
-        "meta": "2025 - 2027",
-        "title": "Methods and technologies for a digital-intelligent foundation supporting integrated product design, manufacturing, and service",
-        "tag": "Subtask of a national key R&D program · PI",
-        "text": "For integrated design, manufacturing, and service scenarios, the project studies digital-intelligent infrastructure and collaborative engineering knowledge mechanisms."
+        "meta": "2026 - 2027",
+        "title": "工装自动化设计系统开发",
+        "tag": "企事业单位委托科技项目 · PI",
+        "text": "开发面向工装设计的自动化系统。",
+        "href": "https://iidgroup.github.io/project.html?id=project-tooling-design-automation"
       },
       {
         "meta": "2025",
         "title": "Model-view recognition software",
         "tag": "Industry project · PI",
-        "text": "An automatic model and view recognition tool for engineering design scenarios, enabling fast retrieval, understanding, and visualization."
+        "text": "An automatic model and view recognition tool for engineering design scenarios, enabling fast retrieval, understanding, and visualization.",
+        "href": "https://iidgroup.github.io/project.html?id=project-model-view-recognition-software"
+      },
+      {
+        "meta": "2024 - 2027",
+        "title": "Methods and technologies for a digital-intelligent foundation supporting integrated product design, manufacturing, and service",
+        "tag": "Subtask of a national key R&D program · PI",
+        "text": "For integrated design, manufacturing, and service scenarios, the project studies digital-intelligent infrastructure and collaborative engineering knowledge mechanisms.",
+        "href": "https://iidgroup.github.io/project.html?id=project-digital-foundation-manufacturing-service"
+      },
+      {
+        "meta": "2024 - 2027",
+        "title": "二〇二四**计划——王佐旭",
+        "tag": "国务院其他部门 · PI",
+        "text": "主持国家级青年人才项目，围绕相关研究方向持续推进。",
+        "href": "https://iidgroup.github.io/project.html?id=project-national-youth-talent-2024"
+      },
+      {
+        "meta": "2023",
+        "title": "支持**型**设计的专利推荐方法研究",
+        "tag": "国务院其他部门 · PI",
+        "text": "主持支持型设计的专利推荐方法研究项目，聚焦专利推荐与设计支持。",
+        "href": "https://iidgroup.github.io/project.html?id=project-patent-recommendation-design"
+      },
+      {
+        "meta": "2023 - 2025",
+        "title": "二〇二三**计划——王佐旭",
+        "tag": "国务院其他部门 · PI",
+        "text": "主持国家级青年人才项目，围绕相关研究方向持续推进。",
+        "href": "https://iidgroup.github.io/project.html?id=project-national-youth-talent-2023"
+      },
+      {
+        "meta": "2023 - 2025",
+        "title": "Graph-based multimodal design knowledge fusion and perception-aware recommendation",
+        "tag": "NSFC Youth Program · PI",
+        "text": "This project studies design knowledge representation, alignment, association, and context-aware recommendation for multimodal design knowledge fusion.",
+        "href": "https://iidgroup.github.io/project.html?id=project-graph-multimodal-design-recommendation"
       }
     ]
   }

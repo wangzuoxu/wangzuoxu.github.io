@@ -4,12 +4,11 @@
 
 ## 维护说明
 
-主页内容通过 `data/` 目录中的四份 JSON 文件维护。
+个人简介和联系方式在本仓库维护。项目、论文和专利条目统一在 [课题组仓库的 data 目录](https://github.com/iidgroup/iidgroup.github.io/tree/main/data) 维护。
 
 - [site.json](./data/site.json) 存放个人简介、联系方式、课题组网址和栏目文案等相对固定的信息。
-- [projects.json](./data/projects.json) 存放中英文研究项目。
-- [publications.json](./data/publications.json) 存放中英文页面共用的论文列表。
-- [patents.json](./data/patents.json) 存放中英文专利与著述。
+- [projects.json](./data/projects.json)、[publications.json](./data/publications.json) 和 [patents.json](./data/patents.json) 保存同步后的主页数据。
+- [iid-sync.json](./data/iid-sync.json) 保存姓名别名、已有英文译名和本地 PDF 对应关系。
 
 ## 推荐修改位置
 
@@ -26,26 +25,27 @@
 - 教学经历
 - 学术荣誉与服务
 
-### 2. 论文列表
+### 2. 同步项目、论文和专利
 
-编辑 [data/publications.json](./data/publications.json)：
+个人主页的 GitHub Actions 每 48 小时读取课题组仓库 `main` 分支，也可通过 Actions 手动运行。它按项目负责人、论文作者和专利发明人的姓名筛选条目，构建成功后提交有变化的 JSON，再部署主页。个人主页的 `main` 分支需要允许工作流提交生成的数据。
 
-- 新增论文
-- 删除论文
-- 修改论文标题、作者、期刊、年份、DOI、PDF 链接
+本地预览课题组仓库尚未推送的改动时，在本仓库运行：
 
-### 3. 项目、专利与著述
+```bash
+npm run sync:iid -- ../iid-githubio/data
+npm run build
+```
 
-项目和专利各有 `zh` 与 `en` 两个栏目。更新研究项目时，编辑 `projects.json` 中对应语言的 `items`。更新专利与著述时，编辑 `patents.json` 中对应语言的 `panels`。
+英文首页优先使用课题组 JSON 提供的 `titleEn` 等英文字段，其次使用已保留的译名，缺少译名时显示原文。论文可在课题组条目中添加 `pdf`，填写绝对网址或相对于课题组网站的路径。个人主页现有 PDF 通过论文 ID 关联，著述仍在专利文件的第二个面板维护。
 
-### 4. 页面模板
+### 3. 页面模板
 
 如果你要调整首页排版、栏目结构或模块显示逻辑，请编辑：
 
 - [src/_includes/partials/home-page.njk](./src/_includes/partials/home-page.njk)
 - [src/_includes/layouts/base.njk](./src/_includes/layouts/base.njk)
 
-### 5. 样式
+### 4. 样式
 
 如果你要调整颜色、间距、字体、按钮样式，请编辑 [styles.css](./styles.css)。
 

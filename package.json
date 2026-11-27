@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "dev": "eleventy --serve",
-    "build": "eleventy"
+    "build": "eleventy",
+    "sync:iid": "node scripts/sync-iid.js"
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.2"
