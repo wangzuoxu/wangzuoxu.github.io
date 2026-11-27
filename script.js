@@ -54,16 +54,21 @@ function makeLink(href, text) {
   return el("a", attrs, text);
 }
 
-function renderHero(data) {
-  const nav = el("nav", { class: "nav-links", "aria-label": "主导航" });
+function renderContactLink(item, researchGroupUrl) {
+  const href = item.researchGroup ? researchGroupUrl : item.href;
+  return href ? makeLink(href, item.value || href) : item.value;
+}
+
+function renderHero(data, researchGroupUrl) {
+  const nav = el("nav", { class: "nav-links" });
+  nav.setAttribute("aria-label", data.ui.primaryNavLabel);
   data.nav.forEach((item) => nav.append(makeLink(item.href, item.label)));
 
   const contacts = el("div", { class: "hero-contacts" });
   data.contacts.forEach((item) => {
     const line = el("span");
     line.append(item.label + "：");
-    if (item.href) line.append(makeLink(item.href, item.value));
-    else line.append(item.value);
+    line.append(renderContactLink(item, researchGroupUrl));
     contacts.append(line);
   });
 
@@ -130,7 +135,7 @@ function renderTwoColSection(section) {
   return root;
 }
 
-function renderPublications(section, publications) {
+function renderPublications(section, publications, ui) {
   const root = el("section", { class: "section", id: section.id }, [
     sectionHeading(section.index, section.title),
     el("div", { class: "section-body" }),
@@ -147,12 +152,12 @@ function renderPublications(section, publications) {
     const line = document.createElement("p");
     line.append(meta.filter(Boolean).join(pub.journal ? " · " : " "));
     if (pub.doi) {
-      line.append(document.createTextNode(" · DOI: "));
+      line.append(document.createTextNode(` · ${ui.doiLabel}: `));
       line.append(makeLink(`https://doi.org/${pub.doi}`, pub.doi));
     }
     if (pub.pdf) {
       line.append(document.createTextNode(" · "));
-      line.append(makeLink(pub.pdf, "Papers"));
+      line.append(makeLink(pub.pdf, ui.pdfLabel));
     }
     if (pub.note) {
       line.append(document.createTextNode(meta.length || pub.doi ? " · " : ""));
@@ -170,7 +175,7 @@ function renderPublications(section, publications) {
   return root;
 }
 
-function renderProjects(section) {
+function renderProjects(section, ui) {
   const root = el("section", { class: "section", id: section.id }, [
     sectionHeading(section.index, section.title),
     el("div", { class: "section-body" }),
@@ -188,7 +193,7 @@ function renderProjects(section) {
     );
     const detail = el("div", { class: "project-detail" }, [
       el("p", {}, item.text),
-      el("div", { class: "project-links" }, [makeLink(item.href, "项目详情和demo")]),
+      el("div", { class: "project-links" }, [item.href ? makeLink(item.href, ui.projectLinkLabel) : null]),
     ]);
     details.append(summary, detail);
     list.append(details);
@@ -197,7 +202,7 @@ function renderProjects(section) {
   return root;
 }
 
-function renderContact(section) {
+function renderContact(section, researchGroupUrl) {
   const root = el("section", { class: "section", id: section.id }, [
     sectionHeading(section.index, section.title),
     el("div", { class: "section-body" }),
@@ -208,7 +213,7 @@ function renderContact(section) {
   section.items.forEach((item) => {
     const li = el("li");
     li.append(item.label + "：");
-    li.append(item.href ? makeLink(item.href, item.value) : item.value);
+    li.append(renderContactLink(item, researchGroupUrl));
     ul.append(li);
   });
   panel.append(ul);
@@ -250,6 +255,9 @@ async function init() {
   app.textContent = "Loading...";
   const site = await loadData();
   const data = selectLocale(site);
+  document.title = data.pageTitle;
+  document.documentElement.lang = data.pageLang;
+  document.querySelector('meta[name="description"]').content = data.pageDescription;
   const publications = await loadPublications([
     apiPath("/api/publications"),
     data.publicationsUrl,
@@ -257,16 +265,16 @@ async function init() {
   ].filter(Boolean));
 
   app.replaceChildren(
-    renderHero(data.hero),
+    renderHero({ ...data.hero, brand: data.brand, ui: data.ui }, site.researchGroupUrl),
     renderSimpleSection(data.sections.education),
     renderSimpleSection(data.sections.work),
     renderTwoColSection(data.sections.research),
-    renderPublications(data.sections.publications, publications),
-    renderProjects(data.sections.projects),
+    renderPublications(data.sections.publications, publications, data.ui),
+    renderProjects(data.sections.projects, data.ui),
     renderTwoColSection(data.sections.patents),
     renderTwoColSection(data.sections.teaching),
     renderTwoColSection(data.sections.awards),
-    renderContact(data.sections.contact)
+    renderContact(data.sections.contact, site.researchGroupUrl)
   );
 }
 

@@ -14,7 +14,9 @@
         {% for item in locale.hero.contacts %}
           <span>
             {{ item.label }}:
-            {% if item.href %}
+            {% if item.researchGroup %}
+              <a href="{{ site.researchGroupUrl }}">{{ item.value or site.researchGroupUrl }}</a>
+            {% elif item.href %}
               <a href="{{ item.href }}">{{ item.value }}</a>
             {% else %}
               {{ item.value }}
@@ -95,7 +97,7 @@
     <div class="section-body">
       <div class="pub-list">
         {% for pub in publications %}
-          {% if loop.index <= 5 %}
+          {% if loop.index <= site.featuredPublicationCount %}
           <article class="pub-item">
             <div class="pub-year">{{ pub.year }}</div>
             <div class="pub-body">
@@ -111,23 +113,23 @@
               </p>
               <p class="pub-links">
                 {% if pub.doi %}
-                  <a href="https://doi.org/{{ pub.doi }}">DOI</a>
+                  <a href="https://doi.org/{{ pub.doi }}">{{ locale.ui.doiLabel }}</a>
                 {% endif %}
                 {% if pub.pdf %}
                   {% if pub.doi %}<span class="sep">·</span>{% endif %}
-                  <a href="{{ pub.pdf | url }}">PDF</a>
+                  <a href="{{ pub.pdf | url }}">{{ locale.ui.pdfLabel }}</a>
                 {% endif %}
               </p>
             </div>
           </article>
           {% endif %}
         {% endfor %}
-        {% if publications.length > 5 %}
+        {% if publications.length > site.featuredPublicationCount %}
           <details class="pub-more">
             <summary>{{ locale.ui.publicationsMore }}</summary>
             <div class="pub-more-body">
               {% for pub in publications %}
-                {% if loop.index > 5 %}
+                {% if loop.index > site.featuredPublicationCount %}
                   <article class="pub-item">
                     <div class="pub-year">{{ pub.year }}</div>
                     <div class="pub-body">
@@ -143,11 +145,11 @@
                       </p>
                       <p class="pub-links">
                         {% if pub.doi %}
-                          <a href="https://doi.org/{{ pub.doi }}">DOI</a>
+                          <a href="https://doi.org/{{ pub.doi }}">{{ locale.ui.doiLabel }}</a>
                         {% endif %}
                         {% if pub.pdf %}
                           {% if pub.doi %}<span class="sep">路</span>{% endif %}
-                          <a href="{{ pub.pdf | url }}">PDF</a>
+                          <a href="{{ pub.pdf | url }}">{{ locale.ui.pdfLabel }}</a>
                         {% endif %}
                       </p>
                     </div>
@@ -166,7 +168,7 @@
     <div class="section-body">
       <p class="projects-callout">
         {{ locale.ui.projectsGroupLabel }}:
-        <a href="https://wangzuoxu.github.io/iid/">https://wangzuoxu.github.io/iid/</a>
+        <a href="{{ site.researchGroupUrl }}">{{ site.researchGroupUrl }}</a>
         <span class="projects-callout-note">{{ locale.ui.projectsCallout }}</span>
       </p>
       <div class="project-list">
@@ -243,7 +245,9 @@
           {% for item in locale.sections.contact.items %}
             <li>
               {{ item.label }}:
-              {% if item.href %}
+              {% if item.researchGroup %}
+                <a href="{{ site.researchGroupUrl }}">{{ item.value or site.researchGroupUrl }}</a>
+              {% elif item.href %}
                 <a href="{{ item.href }}">{{ item.value }}</a>
               {% else %}
                 {{ item.value }}

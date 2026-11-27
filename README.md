@@ -79,6 +79,8 @@ npm run build
 建议保留以下结构：
 
 - `brand`
+- `researchGroupUrl`（中英文首页的课题组链接）
+- `featuredPublicationCount`（论文列表默认展开的条数）
 - `publicationsUrl`
 - `defaultLang`
 - `locales.zh`
